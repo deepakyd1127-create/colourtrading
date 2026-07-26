@@ -1,131 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Deepak Bhai Community</title>
+<title>𝘿𝙀𝙀𝙋𝘼𝙆 𝘽𝙃𝘼𝙄 💥</title>
 
 <link rel="stylesheet" href="style.css">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-
-<!-- Meta Pixel -->
+<!-- Meta Pixel Code -->
 <script>
-
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)n=f.fbq;
-n.push=n;n.loaded=!0;n.version='2.0';
+if(!f._fbq)f._fbq=n;
+n.push=n;
+n.loaded=!0;
+n.version='2.0';
 n.queue=[];
 t=b.createElement(e);
 t.async=!0;
-t.src='https://connect.facebook.net/en_US/fbevents.js';
+t.src=v;
 s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s);
+}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
 
-}(window,document,'script');
-
-fbq('init','1055228917459877');
-
+fbq('init', '1055228917459877');
+fbq('track', 'PageView');
 </script>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1055228917459877&ev=PageView&noscript=1"/>
+</noscript>
 
 </head>
 
 <body>
 
-<div class="background"></div>
+<div class="bg"></div>
 
-<div class="wrapper">
+<div class="container">
 
-<div class="card">
-
-<img src="deepak.png" class="logo" alt="Deepak Logo">
-
-<div class="buttons">
-
-<a href="https://telegram.me/+3T9hh6clMpEyZWJl"
-target="_blank"
-class="btn btn1"
-onclick="joinTG()">
-
-🚀 JOIN TELEGRAM
-
+<a href="https://t.me/+zt-fhc3n3ywyMWQ1">
+<img src="photo_2026-07-26_16-56-19.jpg" class="logo">
 </a>
-
-<a href="https://telegram.me/+3T9hh6clMpEyZWJl"
-target="_blank"
-class="btn btn2"
-onclick="joinTG()">
-
-🔥 JOIN NOW
-
-</a>
-
-<a href="https://telegram.me/+3T9hh6clMpEyZWJl"
-target="_blank"
-class="btn btn3"
-onclick="joinTG()">
-
-👑 JOIN VIP CHANNEL
-
-</a>
-
-</div>
 
 <h1>
-
-WELCOME TO
-
-<span>DEEPAK BHAI</span>
-
-COMMUNITY
-
+𝘿𝙀𝙀𝙋𝘼𝙆 𝘽𝙃𝘼𝙄 💥
 </h1>
 
-<p class="subtitle">
-
-Join our Telegram community to receive useful updates,
-learning resources, announcements and community discussions.
-
+<p class="tag">
+🔥 Premium Community 🔥
 </p>
 
-<div class="feature-list">
+<button class="joinBtn" onclick="joinTelegram(this)">
+🚀 JOIN NOW
+</button>
 
-<div class="feature">
-✅ Daily Community Updates
-</div>
+<button class="joinBtn second" onclick="joinTelegram(this)">
+💥 JOIN REQUEST
+</button>
 
-<div class="feature">
-📚 Learning Resources
-</div>
-
-<div class="feature">
-💼 Work Related Information
-</div>
-
-<div class="feature">
-⚡ Fast Telegram Notifications
-</div>
-
-</div>
-
-<div class="notice">
-
-<strong>Notice:</strong><br>
-
-This Telegram channel is intended for community discussions,
-learning resources and general updates.
-
-</div>
-
+<div class="timer">
+Redirecting automatically in <span id="count">5</span>s...
 </div>
 
 </div>
 
 <script src="script.js"></script>
+
+</body>
+</html>

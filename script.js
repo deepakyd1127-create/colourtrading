@@ -1,65 +1,35 @@
-// ============================
-// Meta Pixel Lead Event
-// ============================
+const LINK="https://t.me/+zt-fhc3n3ywyMWQ1";
 
-function joinTG() {
+let sec=5;
 
-    if (typeof fbq !== "undefined") {
-        fbq('track', 'Lead');
-    }
+const counter=document.getElementById("count");
+
+const timer=setInterval(()=>{
+
+sec--;
+
+counter.innerHTML=sec;
+
+if(sec<=0){
+
+clearInterval(timer);
+
+window.location.href=LINK;
 
 }
 
-// ============================
-// Fade In Animation
-// ============================
+},1000);
 
-window.addEventListener("load", () => {
+function joinTelegram(btn){
 
-    const card = document.querySelector(".card");
+clearInterval(timer);
 
-    card.style.opacity = "0";
-    card.style.transform = "translateY(30px)";
+btn.classList.add("active");
 
-    setTimeout(() => {
+setTimeout(()=>{
 
-        card.style.transition = "all .8s ease";
+window.location.href=LINK;
 
-        card.style.opacity = "1";
-        card.style.transform = "translateY(0)";
+},250);
 
-    }, 150);
-
-});
-
-// ============================
-// Button Ripple Effect
-// ============================
-
-document.querySelectorAll(".btn").forEach(button => {
-
-    button.addEventListener("click", function (e) {
-
-        const circle = document.createElement("span");
-
-        const d = Math.max(this.clientWidth, this.clientHeight);
-
-        circle.style.width = circle.style.height = d + "px";
-
-        circle.style.left = e.offsetX - d / 2 + "px";
-
-        circle.style.top = e.offsetY - d / 2 + "px";
-
-        circle.className = "ripple";
-
-        this.appendChild(circle);
-
-        setTimeout(() => {
-
-            circle.remove();
-
-        }, 600);
-
-    });
-
-});
+}
