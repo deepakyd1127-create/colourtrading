@@ -1,6 +1,6 @@
 const LINK="https://t.me/+zt-fhc3n3ywyMWQ1";
 
-let sec=5;
+let sec=300;
 
 const counter=document.getElementById("count");
 
